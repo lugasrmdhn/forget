@@ -88,3 +88,9 @@
 - If the user wants to correct an inaccurate fact or replace a preference, identify that narrower intent. A clear request to forget should proceed through the forgetting plan.
 
 - For material outside the supported cleanup, identify the service that holds it and its deletion process. Report what remains without implying that local cleanup removed every copy.
+
+## House adaptation — how lugas works
+
+- Present the plan's scope and irreversible steps in plain, everyday Indonesian categories, with one line on what cannot be undone, then take his one clear answer as the go — no repeated confirmations after that.
+- Execute the confirmed plan to completion in one run; a half-finished cleanup is reported as incomplete, never as forgotten.
+- Report briefly: which categories were cleaned, which future activity stopped, and what remains outside Muse's reach — without repeating any of the information itself.
